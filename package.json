@@ -34,6 +34,7 @@
     "vue": "^3.5.44"
   },
   "la": {
+    "title": "主题",
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
